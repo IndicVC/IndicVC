@@ -3,7 +3,10 @@
 
 ## EZ-VC-2
 
-[Demo page](https://indicvc.github.io/Demo/)
+<a href="https://indicvc.github.io/Demo/">
+  <img src="https://img.shields.io/badge/GitHub.io-Demo_Page-blue?logo=GitHub&style=flat-square" alt="Demo Page">
+</a>
+
 
 ## Installation
 

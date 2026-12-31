@@ -7,9 +7,7 @@ This repository provides code for the paper's two proposed models, **EZ-VC-2** a
 | **EZ-VC-2** | F5-TTS | Continuous flow matching conditioned on discrete Xeus speech units | [EZ-VC-2 README](EZ-VC-2/README.md) |
 | **OmniVC** | OmniVoice | Discrete masked diffusion conditioned on Xeus semantic units and acoustic tokens | [OmniVC README](OmniVC/readme.md) |
 
-Listen to examples on our demo page, which is hosted separately from the model code.
-
-[![Demo Page](https://img.shields.io/badge/GitHub.io-Demo_Page-blue?logo=github&style=flat-square)](https://indicvc.github.io/Demo/)
+Listen to examples on our demo page, which is hosted separately from the model code: [![Demo Page](https://img.shields.io/badge/GitHub.io-Demo_Page-blue?logo=github&style=flat-square)](https://indicvc.github.io/Demo/)
 
 ## Repository layout
 
