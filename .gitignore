@@ -1,0 +1,14 @@
+# Large local assets and the separately hosted demo
+/ckpts/
+/Demo/
+
+# Generated files
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pkl
+*.arrow

@@ -1,0 +1,38 @@
+{
+  "telugu": {
+    "male_1": {
+      "audio": "telugu/male_1.wav",
+      "text": "ఉండండి వాడు వాయించేది వాడు గురువు దగ్గర నేర్చుకొన్నాడంట, నేను నేర్చుకోలేదంట."
+    },
+    "male_2": {
+      "audio": "telugu/male_2.wav",
+      "text": "కావున మనం దానిని మాడిఫై చేయలేదు మనం కేవలం ఉపయోగించాము మరియు సీన్ పై ఉంచాము."
+    },
+    "female_1": {
+      "audio": "telugu/female_1.wav",
+      "text": "మధ్య శిలా యుగానికి చెందిన రంగులు వేసిన కుండలు భీంబెట్కా శిలా గృహాలలో కనబడ్డాయి."
+    },
+    "female_2": {
+      "audio": "telugu/female_2.wav",
+      "text": "ఇది అసమానమైన, మాటలకు అందని మరియు నిత్య నూతనమైన విషయం."
+    }
+  },
+  "english": {
+    "male_1": {
+      "audio": "english/male_1.wav",
+      "text": "Can you list all the paid vaccination centres for age group 18 plus years in district Chatra?"
+    },
+    "male_2": {
+      "audio": "english/male_2.wav",
+      "text": "Well, if you're a stock market investor, there was bad news for you in this project. Because taxes and the gains that you make on your investments just went up."
+    },
+    "female_1": {
+      "audio": "english/female_1.wav",
+      "text": "Tree intruding into the room through the broken ventilator."
+    },
+    "female_2": {
+      "audio": "english/female_2.wav",
+      "text": "India's beloved tomato, the red heart of every curry, is suddenly wearing a crown far heavier than usual."
+    }
+  }
+}
