@@ -23,18 +23,6 @@ The two models have **different dependencies and commands**. Install and run eac
 
 ## Getting started
 
-### EZ-VC-2
-
-Follow [installation, training data preparation, and single-pair inference](EZ-VC-2/README.md). The model README gives the 500-unit and 2,000-unit checkpoint layout, the Xeus and K-means requirements, and a command that converts one source WAV using a reference WAV.
-
-For batch inference on the supplied manifests, see [inference_dataset.sh](EZ-VC-2/src/f5_tts/infer/inference_dataset.sh). For WER, CER, speaker similarity, and UTMOS, see the [EZ-VC-2 evaluation guide](EZ-VC-2/src/f5_tts/eval/README.md).
-
-### OmniVC
-
-Follow the [OmniVC setup, training, and batch inference guide](OmniVC/readme.md). Its training configuration and example scripts are under [OmniVC/examples/](OmniVC/examples/). Prepare the JSONL input and supply your OmniVC checkpoint before running its batch inference command. Its [evaluation example](OmniVC/examples/run_eval.sh) takes generated audio and a matching test JSONL.
-
-Keep the model checkpoint, K-means codebook, and unit-to-token mapping from the **same model configuration** together. The two systems use their own configuration files and are not interchangeable merely because both use Xeus units.
-
 ## Evaluation data
 
 The shared manifests are organized as follows:
@@ -50,12 +38,7 @@ Each language directory has a `test_set.lst` and `test_set_wav.scp`. The list id
 
 Download the audio from the original dataset providers and follow their licenses and usage terms. The [EZ-VC-2 README](EZ-VC-2/README.md#public-dataset-sources) lists the sources used in its preparation and evaluation.
 
-## Model files
-
-The [EZ-VC-2 README](EZ-VC-2/README.md#download-model-files-and-test-sets) includes the model-file and evaluation-manifest download locations, along with the expected checkpoint directory structure. OmniVC needs its own trained checkpoint; configure its path using the [OmniVC inference instructions](OmniVC/readme.md#inference).
-
-Large checkpoints, audio datasets, generated WAVs, and evaluation outputs are distributed separately from source code. Keep evaluation manifests and their audio-path mapping together so results can be reproduced.
-
+ 
 ## Acknowledgements
 
 EZ-VC-2 builds on [F5-TTS](https://github.com/SWivid/F5-TTS) and [EZ-VC](https://arxiv.org/abs/2505.16691). OmniVC builds on [OmniVoice](https://github.com/k2-fsa/OmniVoice). Please also cite the original model and dataset releases used in your experiments.
